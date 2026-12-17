@@ -2,7 +2,7 @@
 
 A file-backed work-ticket system for teams of AI agents and the humans who run them. It gives you leases, heartbeats, review tiers, next-hop routing and a mailbox. Any harness that can run a shell command can use it.
 
-**Get it:** Inter-Agent Handoff System on Gumroad (link coming soon) · $69 · commercial software from Arcturion Technologies. This page describes the product; the source ships with the kit.
+**Get it:** [Inter-Agent Handoff System on Gumroad](https://arcturiontech.gumroad.com/l/agent-work-tickets) · $69 · commercial software from Arcturion Technologies. This page describes the product; the source ships with the kit.
 
 ## The problem
 
